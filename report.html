@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>Data Cleaning & Visualization Report</title>
+<style>
+body{font-family:Arial;max-width:1000px;margin:35px auto;line-height:1.6}
+h1,h2{color:#173f8a} .card{display:inline-block;padding:16px;margin:6px;background:#f2f5f9;border-radius:10px}
+img{max-width:100%;margin:10px 0 25px} table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #ddd;padding:8px;text-align:left}
+</style></head><body>
+<h1>Data Cleaning & Visualization Project</h1>
+<p><b>Internship submission report</b> — Retail sales analytics.</p>
+<h2>1. Objective</h2>
+<p>Clean a raw dataset, process data-quality issues, visualize patterns, and communicate actionable insights.</p>
+<h2>2. Data Quality Issues</h2>
+<ul><li>Missing categorical and numeric values</li><li>Duplicate records</li><li>Extreme numeric outliers</li><li>Date type conversion required</li></ul>
+<h2>3. Cleaning Methods</h2>
+<table><tr><th>Issue</th><th>Method</th></tr>
+<tr><td>Missing categorical values</td><td>Mode imputation</td></tr>
+<tr><td>Missing numeric values</td><td>Median imputation</td></tr>
+<tr><td>Duplicates</td><td>Exact duplicate removal</td></tr>
+<tr><td>Outliers</td><td>IQR capping</td></tr>
+<tr><td>Dates</td><td>Datetime conversion</td></tr></table>
+<h2>4. Results</h2>
+<div class="card"><b>Raw records</b><br>1,020</div>
+<div class="card"><b>Clean records</b><br>1,000</div>
+<div class="card"><b>Duplicates removed</b><br>20</div>
+<div class="card"><b>Missing before</b><br>71</div>
+<div class="card"><b>Missing after</b><br>0</div>
+<div class="card"><b>Total sales</b><br>₹126,817</div>
+<h2>5. Visual Analysis</h2>
+<h3>Monthly Sales Trend</h3><img src="outputs/monthly_sales_trend.png">
+<h3>Sales by Category</h3><img src="outputs/sales_by_category.png">
+<h3>Sales by Region</h3><img src="outputs/sales_by_region.png">
+<h3>Sales Distribution</h3><img src="outputs/sales_distribution.png">
+<h3>Payment Methods</h3><img src="outputs/payment_methods.png">
+<h2>6. Key Insights</h2>
+<ul>
+<li>Monthly sales visualization shows changes in demand throughout the year.</li>
+<li>Category analysis identifies the strongest product group as <b>Clothing</b>.</li>
+<li>Regional analysis identifies <b>South</b> as the highest-sales region.</li>
+<li>Payment-method analysis shows how customers prefer to pay.</li>
+<li>Outlier treatment makes summary statistics more stable and reduces the effect of extreme orders.</li>
+</ul>
+<h2>7. Conclusion</h2>
+<p>The project successfully demonstrates the complete pipeline: raw data → quality checks → cleaning → feature engineering → visualization → dashboard → business insights.</p>
+</body></html>
